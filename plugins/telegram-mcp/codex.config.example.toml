@@ -1,0 +1,15 @@
+[mcp_servers.telegram]
+command = "node"
+args = ["C:/Users/<you>/.codex/plugins/telegram-mcp/src/server.js"]
+cwd = "C:/Users/<you>/.codex/plugins/telegram-mcp"
+env_vars = [
+  "TELEGRAM_BOT_TOKEN",
+  "TELEGRAM_ALLOWED_CHAT_IDS",
+  "TELEGRAM_ALLOW_ANY_CHAT",
+  "TELEGRAM_RUNTIME_DATA_DIR",
+  "TELEGRAM_RUNTIME_WORKSPACE_ROOT",
+  "TELEGRAM_RUNTIME_DEFAULT_PROJECT_ROOT",
+  "TELEGRAM_RUNTIME_FULL_ACCESS",
+]
+startup_timeout_sec = 10
+tool_timeout_sec = 30

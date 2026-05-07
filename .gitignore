@@ -1,0 +1,29 @@
+# Node
+node_modules/
+plugins/telegram-mcp/node_modules/
+npm-debug.log*
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+
+# Local runtime and logs
+telegram-runtime/
+plugins/telegram-mcp/telegram-runtime/
+plugins/telegram-mcp/*.log
+plugins/telegram-mcp/logs/
+
+# Codex / local user files
+.codex/
+codex.config.toml
+*.bak
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Git noise
+.idea/
+.vscode/

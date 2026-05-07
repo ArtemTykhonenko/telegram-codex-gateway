@@ -1,0 +1,43 @@
+{
+  "name": "telegram-mcp",
+  "version": "0.1.0",
+  "description": "A local MCP server that lets Codex read Telegram bot updates and send Telegram messages through the Telegram Bot API.",
+  "author": {
+    "name": "Artem Tykhonenko",
+    "email": "tixon1225@gmail.com",
+    "url": "https://github.com/ArtemTykhonenko"
+  },
+  "homepage": "https://core.telegram.org/bots/api",
+  "repository": "local",
+  "license": "MIT",
+  "keywords": [
+    "telegram",
+    "mcp",
+    "bot",
+    "messaging"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Telegram MCP",
+    "shortDescription": "Send and read Telegram bot messages",
+    "longDescription": "Telegram MCP exposes Telegram Bot API operations to Codex through a local stdio MCP server. It reads bot updates, sends messages, checks bot identity, and can restrict sends to approved chat IDs.",
+    "developerName": "Artem Tykhonenko",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://core.telegram.org/bots/api",
+    "privacyPolicyURL": "https://telegram.org/privacy",
+    "termsOfServiceURL": "https://telegram.org/tos",
+    "defaultPrompt": [
+      "Send me a Telegram message with the current project status.",
+      "Check recent Telegram bot updates and summarize unread commands.",
+      "Tell me my Telegram bot identity."
+    ],
+    "brandColor": "#229ED9",
+    "screenshots": []
+  }
+}

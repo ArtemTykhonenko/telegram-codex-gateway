@@ -1,0 +1,22 @@
+{
+  "name": "telegram-codex-gateway",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Telegram gateway and local Codex turn-processing runtime built around a Telegram Bot API bridge plus MCP tools.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/server.js",
+    "start:gateway": "node src/gateway.js",
+    "doctor": "node scripts/doctor.js",
+    "doctor:gateway": "node scripts/doctor-gateway.js",
+    "test:mcp": "node scripts/test-mcp.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "zod": "^4.1.12"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

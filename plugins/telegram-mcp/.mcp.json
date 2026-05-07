@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "telegram": {
+      "command": "node",
+      "args": [
+        "D:/openclaw/plugins/telegram-mcp/src/server.js"
+      ],
+      "env": {
+        "TELEGRAM_BOT_TOKEN": "${TELEGRAM_BOT_TOKEN}",
+        "TELEGRAM_ALLOWED_CHAT_IDS": "${TELEGRAM_ALLOWED_CHAT_IDS}",
+        "TELEGRAM_ALLOW_ANY_CHAT": "${TELEGRAM_ALLOW_ANY_CHAT}"
+      }
+    }
+  }
+}
